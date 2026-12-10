@@ -10,7 +10,7 @@ Functional analysis, workflow modeling, and system configuration of a optical eq
 | :--- | :--- | :--- |
 | **Requirements** | [requirements.md](./requirements.md) | Business requirements and acceptance criteria |
 | **Fit-GAP Analysis** | [fit-gap.md](./fit-gap.md) | Gap evaluation against standard Odoo 18 modules & proposed solutions |
-| **To-Be Process** | [bpmn-to-be.png](./bpmn-to-be.png) | Sales & checkout workflow in BPMN 2.0 (`.drawio` source included) |
+| **To-Be Process** | [bpmn-to-be.pdf](./bpmn-to-be.pdf) | Sales & checkout workflow in BPMN 2.0 (`.drawio` source included) |
 | **UI & Config Proof** | [screenshots/](./screenshots) | Screenshots of configured Odoo storefront, backend, and master data |
 | **Environment** | [docker-compose.yml](./docker-compose.yml) | Containerized setup for Odoo 18 & PostgreSQL 16 (credentials sanitized) |
 
